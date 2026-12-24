@@ -1,0 +1,11 @@
+PAANI ALERT 2.0 — START HERE
+
+1) Extract this ZIP.
+2) Open backend-config.js and add your Supabase Project URL + Publishable/anon key.
+3) If Table Editor already shows pa_cloud_reports, pa_cloud_tanker_requests and pa_cloud_quality_reports, skip SQL setup.
+4) Follow BACKEND_SETUP.md to create an admin login and configure Resend email + Twilio WhatsApp secrets.
+5) Run: python -m http.server 8000
+6) Open http://localhost:8000
+
+Do not put service_role keys, Resend API keys, Twilio tokens, or database passwords in browser files.
+Real email/WhatsApp delivery requires your own provider accounts and secrets.

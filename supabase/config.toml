@@ -1,0 +1,5 @@
+[functions.notify-admin]
+# Public citizen submissions use the anon/publishable key. The function only sends
+# notifications to the configured admin destination. Add rate limiting/CAPTCHA
+# before exposing this prototype to the public internet.
+verify_jwt = false
